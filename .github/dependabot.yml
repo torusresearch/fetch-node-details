@@ -26,6 +26,11 @@ updates:
     cooldown:
       default-days: 3
     open-pull-requests-limit: 10
+    commit-message:
+      # The changeset check waives chore(deps-dev) bumps and auto-creates a patch
+      # changeset for chore(deps) bumps, so Dependabot must keep these subjects.
+      prefix: "chore(deps)"
+      prefix-development: "chore(deps-dev)"
     groups:
       dev-dependencies:
         dependency-type: "development"
